@@ -1,0 +1,13 @@
+node_modules/
+dist/
+data/profile/
+data/storageState.json
+data/shopping-lists/*.local.json
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+
+# Claude Code: les settings perso ne sont pas partagés, mais les skills oui.
+.claude/settings.local.json
